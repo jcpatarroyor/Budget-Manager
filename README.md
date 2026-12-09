@@ -105,4 +105,4 @@ Limitation: the data is a small invented sample (24 transactions, 3 months), so 
 - On macOS with iCloud Desktop sync and Python 3.14, keep the virtual environment in `.venv.nosync` (iCloud marks files as hidden and Python skips them).
 
 ## Assessed version
-Commit: COMMIT_ID
+Commit: 682bb31

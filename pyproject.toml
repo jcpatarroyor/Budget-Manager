@@ -7,10 +7,13 @@ authors = [
     { name = "Juan Camilo Pataroyo", email = "342642401+jcpatarroyor@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 budget-manager = "budget_manager.cli:main"
+budget-analysis = "budget_manager.report_cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]
